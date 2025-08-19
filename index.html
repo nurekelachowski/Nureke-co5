@@ -1,0 +1,259 @@
+# Nureke-co5
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Нурхан — IT-услуги</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-light: #ffffff;
+      --text-light: #1a1a1a;
+      --bg-dark: #121212;
+      --text-dark: #f0f0f0;
+      --accent: #00bcd4;
+      --card-light: #f9f9f9;
+      --card-dark: #1e1e1e;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-light);
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    body.dark {
+      background-color: var(--bg-dark);
+      color: var(--text-dark);
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 16px;
+      color: inherit;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background-color: var(--card-light);
+      padding: 15px;
+      border-top: 2px solid var(--accent);
+      border-bottom: 2px solid var(--accent);
+    }
+
+    body.dark nav {
+      background-color: var(--card-dark);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #007fa3;
+    }
+
+    section {
+      max-width: 700px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    h2 {
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 10px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    li::before {
+      content: "✅";
+      position: absolute;
+      left: 0;
+    }
+
+    blockquote {
+      background: #e0f7fa;
+      padding: 15px;
+      border-left: 5px solid var(--accent);
+      margin: 10px 0;
+      border-radius: 5px;
+      font-style: italic;
+    }
+
+    body.dark blockquote {
+      background: #263238;
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .contact-buttons a {
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      color: white;
+      transition: background 0.3s ease;
+    }
+
+    .whatsapp {
+      background: #25D366;
+    }
+
+    .whatsapp:hover {
+      background: #1da851;
+    }
+
+    .telegram {
+      background: #0088cc;
+    }
+
+    .telegram:hover {
+      background: #0070b8;
+    }
+
+    .theme-toggle, .lang-toggle {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .theme-toggle button, .lang-toggle button {
+      background-color: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      margin: 0 10px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9em;
+      padding: 20px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 id="title">👨‍💻 Нурхан — IT-услуги</h1>
+    <p id="subtitle">Создание сайтов, настройка техники, помощь онлайн</p>
+  </header>
+
+  <nav>
+    <a href="#services" id="nav-services">Услуги</a>
+    <a href="#feedback" id="nav-feedback">Отзывы</a>
+    <a href="#contact" id="nav-contact">Связь</a>
+  </nav>
+
+  <section id="services">
+    <h2 id="services-title">🛠 Услуги</h2>
+    <ul id="services-list">
+      <li>Создание адаптивных сайтов</li>
+      <li>Настройка Windows, Android, Wi-Fi</li>
+      <li>Установка и обновление программ</li>
+      <li>Онлайн-консультации по технике</li>
+    </ul>
+  </section>
+
+  <section id="feedback">
+    <h2 id="feedback-title">🗣 Отзывы</h2>
+    <blockquote id="review1">«Нурхан всё настроил быстро и понятно. Очень доволен!» — Айдар</blockquote>
+    <blockquote id="review2">«Сайт получился стильным и удобным. Спасибо!» — Алия</blockquote>
+  </section>
+
+  <section id="contact">
+    <h2 id="contact-title">📞 Связь со мной</h2>
+    <div class="contact-buttons">
+      <a href="https://wa.me/77750576263" class="whatsapp">WhatsApp</a>
+      <a href="https://t.me/nurekelachowski" class="telegram">Telegram</a>
+    </div>
+  </section>
+
+  <div class="theme-toggle">
+    <button onclick="toggleTheme()">🌗 Переключить тему</button>
+  </div>
+
+  <div class="lang-toggle">
+    <button onclick="setLang('ru')">🇷🇺 Русский</button>
+    <button onclick="setLang('kk')">🇰🇿 Қазақша</button>
+  </div>
+
+  <footer id="footer">
+    🔐 Ваши данные не передаются третьим лицам. Я уважаю вашу конфиденциальность.<br>
+    © 2025 Нурхан. Все права защищены.
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark');
+    }
+
+    const translations = {
+      ru: {
+        title: "👨‍💻 Нурхан — IT-услуги",
+        subtitle: "Создание сайтов, настройка техники, помощь онлайн",
+        nav: ["Услуги", "Отзывы", "Связь"],
+        servicesTitle: "🛠 Услуги",
+        servicesList: [
+          "Создание адаптивных сайтов",
+          "Настройка Windows, Android, Wi-Fi",
+          "Установка и обновление программ",
+          "Онлайн-консультации по технике"
+        ],
+        feedbackTitle: "🗣 Отзывы",
+        review1: "«Нурхан всё настроил быстро и понятно. Очень доволен!» — Айдар",
+        review2: "«Сайт получился стильным и удобным. Спасибо!» — Алия",
+        contactTitle: "📞 Связь со мной",
+        footer: "🔐 Ваши данные не передаются третьим лицам. Я уважаю вашу конфиденциальность.<br>© 2025 Нурхан. Все права защищены."
+      },
+      kk: {
+        title: "👨‍💻 Нұрхан — IT қызметтері",
+        subtitle: "Сайт жасау, техника баптау, онлайн көмек",
+        nav: ["Қызметтер", "Пікірлер", "Байланыс"],
+        servicesTitle: "🛠 Қызметтер",
+        servicesList: [
+          "Адаптивті сайттар жасау",
+          "Windows, Android, Wi-Fi баптау",
+          "Бағдарламаларды орнату және жаңарту",
+          "Техника бойынша онлайн кеңес"
+        ],
+        feedbackTitle: "🗣 Пікірлер",
+        review1: "«Нұрхан бәрін тез әрі түсінікті етіп баптады. Риза болдым!» — Айдар",
+        review2: "«Сайт стильді және ыңғайлы болды. Рақмет!» — Алия",
+        contactTitle: "📞 Менімен байланыс",
+        footer: "🔐 Деректеріңіз үшінші тұлғаларға берілмейді. Мен сіздің құпиялығыңызды құрметтеймін.<br>© 2025 Нұрхан. Барлық құқықтар
